@@ -4,13 +4,13 @@ WeFlow 是一个**完全本地**的微信**实时**聊天记录查看、分析�
 
 ---
 
-<p align="center">
+<p align="center">   <p align="center">
   <img src="app.png" alt="WeFlow" width="90%">
-</p>
+</   & lt;p>
 
 ---
 
-<p align="center">
+<p align="center">   <p align="center">
 <a href="https://github.com/hicccc77/WeFlow/stargazers">
 <img src="https://img.shields.io/github/stars/hicccc77/WeFlow?style=flat-square" alt="Stargazers">
 </a>
@@ -29,11 +29,17 @@ WeFlow 是一个**完全本地**的微信**实时**聊天记录查看、分析�
 </p>
 
 
-> [!TIP]
+> [!TIP]   在[!提示)
 > 如果导出聊天记录后，想深入分析聊天内容可以试试 [ChatLab](https://chatlab.fun/)
 
 > [!NOTE]
 > 仅支持微信 **4.0 及以上**版本，确保你的微信版本符合要求
+
+> 📢 [加入我们的Telegram频道](https://t.me/weflow_cc)以下载和获取最新信息
+
+**原作者已经在6月3日删库，下方的Chatlog项目也已经删库,详见[ChatLog项目页](https://github.com/sjzar/chatlog)**
+
+**目前来看Telegram频道内的文件暂未删除，可以前往Telegram下载**
 
 ## 主要功能
 
@@ -50,8 +56,8 @@ WeFlow 是一个**完全本地**的微信**实时**聊天记录查看、分析�
 
 | 平台 | 设备/架构 | 安装包 |
 |------|----------|--------|
-| Windows | Windows10+、x64（amd64） | `.exe` |
-| macOS | Apple Silicon（M 系列，arm64） | `.dmg` |
+| Windows | Windows10+、x64（amd64） | `.exe` || Windows | Windows10, x64(amd64) | ' .exe
+| macOS | Apple Silicon（M 系列，arm64） | `.dmg` || macOS | Apple Silicon(M系列，arm64) | '。dmg的|
 | Linux | x64 设备（amd64） | `.AppImage`、`.tar.gz` |
 
 
